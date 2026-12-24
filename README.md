@@ -1,15 +1,14 @@
 # 🐍 PY-Animation
 
-
 This is my collection of looping 3D pixel-art animations, built entirely with code. No image files, no 3D models: just Python, a few shaders and imagination.
 
 📸 Follow [@codesbyikaris](https://www.instagram.com/codesbyikaris/) for new animations.
 
 ## ✨ Gallery
 
-| Red Roses | Moon Lily | Golden Seed | Kintsugi Heart |
+| Red Roses | Moon Lily | Golden Seed | Kintsugi Heart | 
 |:---:|:---:|:---:|:---:|
-| [<img src="flowers/red-roses/docs/preview.png" width="200" alt="Red Roses">](flowers/red-roses) | [<img src="flowers/moon-lily/docs/preview.png" width="200" alt="Moon Lily">](flowers/moon-lily) | [<img src="flowers/golden-seed/docs/preview.png" width="200" alt="Golden Seed">](flowers/golden-seed) | [<img src="love/kintsugi-heart/docs/preview.png" width="200" alt="Kintsugi Heart">](love/kintsugi-heart) |
+| [<img src="flowers/red-roses/docs/preview.png" width="200" alt="Red Roses">](flowers/red-roses) | [<img src="flowers/moon-lily/docs/preview.png" width="200" alt="Moon Lily">](flowers/moon-lily) | [<img src="flowers/golden-seed/docs/preview.png" width="200" alt="Golden Seed">](flowers/golden-seed) | [<img src="love/kintsugi-heart/docs/preview.png" width="200" alt="Kintsugi Heart">](love/kintsugi-heart) | [<img src="trees/one-year/docs/preview.png" width="200" alt="One Year">](trees/one-year) |
 
 ## 🚀 What's inside
 
