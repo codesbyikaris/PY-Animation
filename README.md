@@ -1,10 +1,9 @@
 # 🐍 PY-Animation
 
-**Flowers woven from light, and a glass heart mended with gold.**
 
 This is my collection of looping 3D pixel-art animations, built entirely with code. No image files, no 3D models: just Python, a few shaders and imagination.
 
-📸 Follow [@YOUR_HANDLE](https://www.instagram.com/YOUR_HANDLE/) for new animations.
+📸 Follow [@codesbyikaris](https://www.instagram.com/codesbyikaris/) for new animations.
 
 ## ✨ Gallery
 
