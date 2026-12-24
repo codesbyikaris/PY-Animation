@@ -40,7 +40,7 @@ Choose a number from the menu. **Space** restarts the animation and **Esc** clos
 | Need | For | Notes |
 |---|---|---|
 | OpenGL 4.3+ | Red Roses, Moon Lily, Golden Seed | Not available on macOS |
-| OpenGL 3.3+ | Kintsugi Heart | |
+| OpenGL 3.3+ | Kintsugi Heart, One Year | |
 | NumPy, ModernGL, Pygame | All | Installed from `requirements.txt` |
 | FFmpeg | Saving videos only | Windows: `winget install --id Gyan.FFmpeg -e` |
 
