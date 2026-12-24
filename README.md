@@ -16,6 +16,7 @@ This is my collection of looping 3D pixel-art animations, built entirely with co
 - 🌙 **Moon Lily:** fireflies build a moonlit bouquet in a glass vase.
 - 🌻 **Golden Seed:** sunflowers grow seed by seed, then unwind into a golden whirl.
 - 💛 **Kintsugi Heart:** a glass heart shatters and is mended with molten gold.
+- 🍂 **One Year:** One tree goes from bare to blossom, green and snow.
 
 ## 🛠️ Built with
 
